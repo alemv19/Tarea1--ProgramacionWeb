@@ -19,8 +19,8 @@ Deberás desarrollar una página web con HTML y CSS que muestre un listado de ar
 ---
 
 ## 🔗 Enlace al proyecto
-Repositorio en GitHub: [hjkhj]  
-Deploy: [LINK]
+Repositorio en GitHub: https://github.com/alemv19/Tarea1--ProgramacionWeb  
+Deploy: https://alemv19.github.io/Tarea1--ProgramacionWeb/
 ---
 
 ## 📝 Reflexión
